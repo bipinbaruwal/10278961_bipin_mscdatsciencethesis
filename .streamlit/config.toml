@@ -1,0 +1,15 @@
+# Look of the dashboard (colours). The cards, map tiles and tabs are styled in dashboard.py (CSS).
+[theme]
+base = "light"
+primaryColor = "#0B6E79"
+backgroundColor = "#F6F8FB"
+secondaryBackgroundColor = "#EEF2F6"
+textColor = "#101828"
+font = "sans serif"
+
+[client]
+# hide developer-only menu items (such as "Deploy") from municipal users
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

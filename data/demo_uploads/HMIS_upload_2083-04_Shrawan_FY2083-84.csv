@@ -1,0 +1,14 @@
+﻿ward_no,health_facility,fiscal_year,month_no_fy,month_bs,period_bs,approx_gregorian,target_expected_pregnancies,target_expected_live_births,target_under1,bcg_0_11m,penta1_0_11m,penta2_0_11m,penta3_0_11m,opv1_0_11m,opv2_0_11m,opv3_0_11m,measles_mr1_0_11m,anc1_any_visit,anc4_protocol,anc8_protocol,institutional_deliveries_hf,births_reported,births_weighed,lbw_births_under_2500g,neonatal_deaths,postneonatal_deaths,infant_ari_cases,infant_pneumonia_psbi_cases,infant_diarrhoea_cases,infant_new_underweight_cases,reporting_status
+1,Basic Health Service Centre - Ward 1,2083/84,1,Shrawan,2083-04,2026-07,126,107,107,0,2,2,0,0,9,0,5,3,0,0,,3,7,0,0,0,0,0,2,0,on_time
+2,Chapali Bhadrakali Health Post,2083/84,1,Shrawan,2083-04,2026-07,178,151,150,40,६,10,2,4,4,7,6,5,0,0,,4,3,0,0,0,0,0,0,0,on_time
+3,Budhanilkantha Health Post (Birthing Centre),2083/84,1,Shrawan,2083-04,2026-07,233,198,197,9,20,10,12,14,20,31,20,14,2,5,4,14,22,1,0,0,9,4,2,0,on_time
+4,No ward facility (served by neighbouring HFs),2083/84,1,Shrawan,2083-04,2026-07,205,174,173,0,4,0,3,2,4,3,4,8,0,5,,12,10,1,2,2,1,0,1,0,on_time
+5,Basic Health Service Centre - Ward 5,2083/84,1,Shrawan,2083-04,2026-07,186,157,157,1,0,13,3,9,4,4,1,1,0,3,,3,4,0,0,0,0,0,5,0,on_time
+6,Khadka Bhadrakali Health Post,2083/84,1,Shrawan,2083-04,2026-07,173,146,146,2,8,18,6,9,15,9,7,7,3,8,,10,6,0,0,0,0,0,0,0,on_time
+7,Basic Health Service Centre - Ward 7,2083/84,1,Shrawan,2083-04,2026-07,145,123,122,0,18,0,5,5,4,11,5,2,0,4,,9,3,0,0,0,1,0,1,2,on_time
+8,Mahankal Health Post (Wards 8-9),2083/84,1,Shrawan,2083-04,2026-07,160,135,136,0,3,4,0,7,0,1,4,1,1,0,,6,5,0,0,0,1,0,3,1,on_time
+9,Mahankal Health Post (Wards 8-9),2083/84,1,Shrawan,2083-04,2026-07,284,241,240,1,6,7,3,2,5,15,6,8,3,0,,23,15,2,0,0,1,18,8,0,on_time
+10,Budhanilkantha Municipal Hospital,2083/84,1,Shrawan,2083-04,2026-07,317,269,268,36,21,16,11,15,37,16,19,33,1,1,4,10,6,0,0,0,2,0,2,0,on_time
+11,Kapan Health Post,2083/84,1,Shrawan,2083-04,2026-07,330,280,279,1,3,19,23,11,25,28,26,15,4,8,,11,11,1,0,0,0,0,1,0,on_time
+12,Basic Health Service Centre - Ward 12,2083/84,1,Shrawan,2083-04,2026-07,256,217,216,2,4,1,2,0,1,2,10,13,1,12,,11,11,2,0,0,4,0,0,6,on_time
+13,Chunikhel Health Post (Birthing Centre),2083/84,1,Shrawan,2083-04,2026-07,161,137,137,7,1,14,6,18,4,3,19,22,5,3,0,14,5,2,0,0,2,0,0,0,on_time

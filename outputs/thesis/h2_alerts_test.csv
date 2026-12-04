@@ -1,0 +1,9 @@
+group,design,rows,true_high_risk,flag_rate,FNR_vs_true,precision_vs_true,FNR_vs_HMIS_label
+All wards,Risk score only,429,67,0.254,0.239,0.468,0.4
+All wards,Risk score + indicator alerts,429,67,0.378,0.209,0.327,0.343
+High vulnerability,Risk score only,99,57,0.737,0.123,0.685,0.159
+High vulnerability,Risk score + indicator alerts,99,57,0.758,0.123,0.667,0.159
+Low vulnerability,Risk score only,132,2,0.159,0.5,0.048,0.789
+Low vulnerability,Risk score + indicator alerts,132,2,0.25,0.5,0.03,0.684
+Mid vulnerability,Risk score only,198,8,0.076,1.0,0.0,0.857
+Mid vulnerability,Risk score + indicator alerts,198,8,0.273,0.75,0.037,0.571

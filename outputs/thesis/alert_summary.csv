@@ -1,0 +1,6 @@
+measure,value
+ward-months (test years),468.0
+with >= 1 alert,130.0
+share with alert,0.278
+share with alert among model-Low,0.166
+share with alert among model-High,0.635

@@ -1,0 +1,121 @@
+unit,indicator,fiscal_year,deck_value,synthetic_value,source
+Ward 1 (BHSC-1),penta1,2080/81,34.0,33.0,BHSC-1 deck
+Ward 1 (BHSC-1),penta1,2081/82,16.0,24.0,BHSC-1 deck
+Ward 1 (BHSC-1),penta1,2082/83,25.0,30.0,BHSC-1 deck
+Ward 1 (BHSC-1),penta3,2080/81,47.0,51.0,BHSC-1 deck
+Ward 1 (BHSC-1),penta3,2081/82,17.0,24.0,BHSC-1 deck
+Ward 1 (BHSC-1),penta3,2082/83,38.0,23.0,BHSC-1 deck
+Ward 1 (BHSC-1),mr1,2080/81,36.0,34.0,BHSC-1 deck
+Ward 1 (BHSC-1),mr1,2081/82,24.0,24.0,BHSC-1 deck
+Ward 1 (BHSC-1),mr1,2082/83,41.0,44.0,BHSC-1 deck
+Ward 1 (BHSC-1),bcg,2080/81,10.0,11.0,BHSC-1 deck
+Ward 1 (BHSC-1),bcg,2081/82,4.0,3.0,BHSC-1 deck
+Ward 1 (BHSC-1),bcg,2082/83,4.0,5.0,BHSC-1 deck
+Ward 1 (BHSC-1),anc1,2080/81,10.7,10.0,BHSC-1 deck
+Ward 1 (BHSC-1),anc1,2081/82,7.1,11.0,BHSC-1 deck
+Ward 1 (BHSC-1),anc1,2082/83,17.8,17.0,BHSC-1 deck
+Ward 1 (BHSC-1),anc4,2080/81,32.0,31.0,BHSC-1 deck
+Ward 1 (BHSC-1),anc4,2081/82,23.1,14.0,BHSC-1 deck
+Ward 1 (BHSC-1),anc4,2082/83,17.8,22.0,BHSC-1 deck
+Ward 1 (BHSC-1),anc8,2080/81,1.8,5.0,BHSC-1 deck
+Ward 1 (BHSC-1),anc8,2081/82,8.9,7.0,BHSC-1 deck
+Ward 1 (BHSC-1),anc8,2082/83,12.5,14.0,BHSC-1 deck
+Ward 1 (BHSC-1),gm_new,2080/81,60.0,62.0,BHSC-1 deck
+Ward 1 (BHSC-1),gm_new,2081/82,20.0,25.0,BHSC-1 deck
+Ward 1 (BHSC-1),gm_new,2082/83,32.0,36.0,BHSC-1 deck
+Ward 2 (Chapali Bhadrakali HP),penta1,2080/81,67.7,77.0,Ward 2 deck
+Ward 2 (Chapali Bhadrakali HP),penta1,2081/82,56.4,59.0,Ward 2 deck
+Ward 2 (Chapali Bhadrakali HP),penta1,2082/83,53.0,47.0,Ward 2 deck
+Ward 2 (Chapali Bhadrakali HP),penta3,2080/81,81.8,71.0,Ward 2 deck
+Ward 2 (Chapali Bhadrakali HP),penta3,2081/82,57.8,73.0,Ward 2 deck
+Ward 2 (Chapali Bhadrakali HP),penta3,2082/83,74.0,46.0,Ward 2 deck
+Ward 2 (Chapali Bhadrakali HP),mr1,2080/81,98.7,95.0,Ward 2 deck
+Ward 2 (Chapali Bhadrakali HP),mr1,2081/82,69.1,74.0,Ward 2 deck
+Ward 2 (Chapali Bhadrakali HP),mr1,2082/83,79.0,92.0,Ward 2 deck
+Ward 2 (Chapali Bhadrakali HP),bcg,2080/81,18.3,21.0,Ward 2 deck
+Ward 2 (Chapali Bhadrakali HP),bcg,2081/82,19.7,25.0,Ward 2 deck
+Ward 2 (Chapali Bhadrakali HP),bcg,2082/83,17.0,14.0,Ward 2 deck
+Ward 2 (Chapali Bhadrakali HP),anc1,2080/81,18.4,25.0,Ward 2 deck
+Ward 2 (Chapali Bhadrakali HP),anc1,2081/82,35.1,35.0,Ward 2 deck
+Ward 2 (Chapali Bhadrakali HP),anc1,2082/83,43.4,37.0,Ward 2 deck
+Ward 2 (Chapali Bhadrakali HP),anc4,2080/81,10.0,18.0,Ward 2 deck
+Ward 2 (Chapali Bhadrakali HP),anc4,2081/82,16.7,22.0,Ward 2 deck
+Ward 2 (Chapali Bhadrakali HP),anc4,2082/83,30.1,39.0,Ward 2 deck
+Ward 2 (Chapali Bhadrakali HP),anc8,2080/81,5.0,5.0,Ward 2 deck
+Ward 2 (Chapali Bhadrakali HP),anc8,2081/82,13.4,14.0,Ward 2 deck
+Ward 2 (Chapali Bhadrakali HP),anc8,2082/83,21.7,23.0,Ward 2 deck
+Ward 2 (Chapali Bhadrakali HP),gm_new,2080/81,95.9,102.0,Ward 2 deck
+Ward 2 (Chapali Bhadrakali HP),gm_new,2081/82,84.6,75.0,Ward 2 deck
+Ward 2 (Chapali Bhadrakali HP),gm_new,2082/83,60.6,60.0,Ward 2 deck
+Wards 8+9 (Mahankal HP),penta1,2080/81,118.0,103.0,Mahankal deck
+Wards 8+9 (Mahankal HP),penta1,2081/82,104.0,115.0,Mahankal deck
+Wards 8+9 (Mahankal HP),penta1,2082/83,90.0,93.0,Mahankal deck
+Wards 8+9 (Mahankal HP),penta3,2080/81,168.0,140.0,Mahankal deck
+Wards 8+9 (Mahankal HP),penta3,2081/82,142.0,141.0,Mahankal deck
+Wards 8+9 (Mahankal HP),penta3,2082/83,106.0,110.0,Mahankal deck
+Wards 8+9 (Mahankal HP),mr1,2080/81,181.0,165.0,Mahankal deck
+Wards 8+9 (Mahankal HP),mr1,2081/82,177.0,187.0,Mahankal deck
+Wards 8+9 (Mahankal HP),mr1,2082/83,145.0,153.0,Mahankal deck
+Wards 8+9 (Mahankal HP),bcg,2080/81,14.0,13.0,Mahankal deck
+Wards 8+9 (Mahankal HP),bcg,2081/82,8.0,10.0,Mahankal deck
+Wards 8+9 (Mahankal HP),bcg,2082/83,9.0,11.0,Mahankal deck
+Wards 8+9 (Mahankal HP),anc1,2080/81,62.6,69.0,Mahankal deck
+Wards 8+9 (Mahankal HP),anc1,2081/82,57.5,60.0,Mahankal deck
+Wards 8+9 (Mahankal HP),anc1,2082/83,76.7,75.0,Mahankal deck
+Wards 8+9 (Mahankal HP),anc4,2080/81,13.7,20.0,Mahankal deck
+Wards 8+9 (Mahankal HP),anc4,2081/82,13.5,26.0,Mahankal deck
+Wards 8+9 (Mahankal HP),anc4,2082/83,57.5,66.0,Mahankal deck
+Wards 8+9 (Mahankal HP),anc8,2080/81,12.3,14.0,Mahankal deck
+Wards 8+9 (Mahankal HP),anc8,2081/82,8.2,9.0,Mahankal deck
+Wards 8+9 (Mahankal HP),anc8,2082/83,19.2,22.0,Mahankal deck
+Wards 8+9 (Mahankal HP),gm_new,2080/81,184.0,158.0,Mahankal deck
+Wards 8+9 (Mahankal HP),gm_new,2081/82,146.0,160.0,Mahankal deck
+Wards 8+9 (Mahankal HP),gm_new,2082/83,216.0,234.0,Mahankal deck
+Ward 13 (Chunikhel HP),penta1,2080/81,120.5,124.0,Chunikhel deck
+Ward 13 (Chunikhel HP),penta1,2081/82,86.5,104.0,Chunikhel deck
+Ward 13 (Chunikhel HP),penta1,2082/83,155.0,131.0,Chunikhel deck
+Ward 13 (Chunikhel HP),penta3,2080/81,124.5,147.0,Chunikhel deck
+Ward 13 (Chunikhel HP),penta3,2081/82,104.8,142.0,Chunikhel deck
+Ward 13 (Chunikhel HP),penta3,2082/83,147.0,122.0,Chunikhel deck
+Ward 13 (Chunikhel HP),mr1,2080/81,155.9,154.0,Chunikhel deck
+Ward 13 (Chunikhel HP),mr1,2081/82,107.4,113.0,Chunikhel deck
+Ward 13 (Chunikhel HP),mr1,2082/83,163.0,153.0,Chunikhel deck
+Ward 13 (Chunikhel HP),bcg,2080/81,61.6,60.0,Chunikhel deck
+Ward 13 (Chunikhel HP),bcg,2081/82,40.6,44.0,Chunikhel deck
+Ward 13 (Chunikhel HP),bcg,2082/83,55.0,46.0,Chunikhel deck
+Ward 13 (Chunikhel HP),anc1,2080/81,97.7,85.0,Chunikhel deck
+Ward 13 (Chunikhel HP),anc1,2081/82,117.8,121.0,Chunikhel deck
+Ward 13 (Chunikhel HP),anc1,2082/83,133.3,164.0,Chunikhel deck
+Ward 13 (Chunikhel HP),anc4,2080/81,29.5,24.0,Chunikhel deck
+Ward 13 (Chunikhel HP),anc4,2081/82,31.0,48.0,Chunikhel deck
+Ward 13 (Chunikhel HP),anc4,2082/83,77.5,67.0,Chunikhel deck
+Ward 13 (Chunikhel HP),anc8,2080/81,34.1,43.0,Chunikhel deck
+Ward 13 (Chunikhel HP),anc8,2081/82,40.3,52.0,Chunikhel deck
+Ward 13 (Chunikhel HP),anc8,2082/83,83.7,63.0,Chunikhel deck
+Ward 13 (Chunikhel HP),gm_new,2080/81,241.0,223.0,Chunikhel deck
+Ward 13 (Chunikhel HP),gm_new,2081/82,146.7,181.0,Chunikhel deck
+Ward 13 (Chunikhel HP),gm_new,2082/83,178.2,176.0,Chunikhel deck
+Municipality (all wards),penta1,2080/81,1263.0,1228.0,Municipal Public Health Division deck
+Municipality (all wards),penta1,2081/82,1006.0,1180.0,Municipal Public Health Division deck
+Municipality (all wards),penta1,2082/83,1442.0,1448.0,Municipal Public Health Division deck
+Municipality (all wards),penta3,2080/81,1557.7,1487.0,Municipal Public Health Division deck
+Municipality (all wards),penta3,2081/82,1159.1,1333.0,Municipal Public Health Division deck
+Municipality (all wards),penta3,2082/83,1679.0,1532.0,Municipal Public Health Division deck
+Municipality (all wards),mr1,2080/81,1726.1,1626.0,Municipal Public Health Division deck
+Municipality (all wards),mr1,2081/82,1224.7,1370.0,Municipal Public Health Division deck
+Municipality (all wards),mr1,2082/83,1840.0,1843.0,Municipal Public Health Division deck
+Municipality (all wards),bcg,2080/81,736.8,714.0,Municipal Public Health Division deck
+Municipality (all wards),bcg,2081/82,546.8,566.0,Municipal Public Health Division deck
+Municipality (all wards),bcg,2082/83,770.0,713.0,Municipal Public Health Division deck
+Municipality (all wards),anc1,2080/81,1337.0,1381.0,Municipal Public Health Division deck
+Municipality (all wards),anc1,2081/82,1283.0,1292.0,Municipal Public Health Division deck
+Municipality (all wards),anc1,2082/83,1300.0,1303.0,Municipal Public Health Division deck
+Municipality (all wards),anc8,2080/81,364.0,376.0,Municipal Public Health Division deck
+Municipality (all wards),anc8,2081/82,459.0,509.0,Municipal Public Health Division deck
+Municipality (all wards),anc8,2082/83,798.0,761.0,Municipal Public Health Division deck
+Municipality (all wards),gm_new,2080/81,1800.0,1794.0,Municipal Public Health Division deck
+Municipality (all wards),gm_new,2081/82,1856.0,1857.0,Municipal Public Health Division deck
+Municipality (all wards),gm_new,2082/83,1570.0,1696.0,Municipal Public Health Division deck
+Municipality (all wards),inst_deliv,2080/81,165.0,151.0,Municipal Public Health Division deck
+Municipality (all wards),inst_deliv,2081/82,142.0,166.0,Municipal Public Health Division deck
+Municipality (all wards),inst_deliv,2082/83,171.0,165.0,Municipal Public Health Division deck

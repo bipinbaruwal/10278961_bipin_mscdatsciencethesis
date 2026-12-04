@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the thesis below."
+title: "Infant Health Risk Dashboard for Budhanilkantha Municipality, Nepal"
+abstract: >-
+  Explainable machine-learning early-warning tool (XGBoost, SHAP, indicator alerts) and Streamlit dashboard
+  for ward-level infant health risk, with a synthetic data generator calibrated to municipal review reports.
+type: software
+authors:
+  - family-names: Baruwal
+    given-names: Bipin
+version: 1.0.0
+date-released: 2026-12-04
+license: MIT
+keywords:
+  - explainable machine learning
+  - SHAP
+  - XGBoost
+  - infant health
+  - HMIS
+  - synthetic data
+  - Nepal
+preferred-citation:
+  type: thesis
+  title: "Development and Validation of an Explainable Machine Learning Dashboard for Infant Health Risk Prediction and Municipal Planning in Budhanilkantha Municipality, Nepal"
+  authors:
+    - family-names: Baruwal
+      given-names: Bipin
+  year: 2026
+  thesis-type: "MSc Individual Research Project report"
+  institution:
+    name: "Softwarica College of IT and E-Commerce, in collaboration with Coventry University"

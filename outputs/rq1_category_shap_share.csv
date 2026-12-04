@@ -1,0 +1,6 @@
+category,share_of_total_shap
+Vaccination,0.3573
+Context (season & recent history),0.3483
+Economic vulnerability,0.1811
+Birth weight,0.0733
+Maternal care,0.04

@@ -1,0 +1,24 @@
+﻿check,expected,found,result
+File accepted (no blocking problem),no error messages,accepted,PASS
+Every ward scored for Asoj 2083 (FY 2083/84),13 wards,13 wards,PASS
+Risk probabilities valid,all between 0 and 1,0.026 to 0.526,PASS
+Risk tiers follow the thresholds,"High >= 26%, Medium >= 13%",13/13 match,PASS
+A ward with an alert is never green,0 green wards with alerts,0 green with alerts; 6 ward(s) have alerts,PASS
+Actions written in English and Nepali,every ward,present,PASS
+Same file scored twice gives the same result,identical,identical,PASS
+Fast enough for monthly use,under 60 seconds,1.4 s,PASS
+Ward 9: ANC drop raises the ANC alert,ANC attendance down >= 35%,ANC attendance down >= 35%; Infant illness >= 2.5x this ward's usual level,PASS
+Ward 9: outbreak raises the infant-illness alert,Infant illness >= 2.5x this ward's usual level,ANC attendance down >= 35%; Infant illness >= 2.5x this ward's usual level,PASS
+Ward 9: status is amber or red,amber/red,"amber (model risk 11%, Low)",PASS
+Ward 8: low-birth-weight spike raises the LBW alert,LBW proportion >= 18% (quarter),LBW proportion >= 18% (quarter),PASS
+Ward 4: missing report raises the missing-report alert,Monthly report missing,Infant illness >= 2.5x this ward's usual level; Monthly report missing,PASS
+Ward 4: still scored from earlier months,a risk value,20%,PASS
+Ward 13: Nepali digits converted to numbers,"3 cells: penta1_0_11m=9, opv1_0_11m=21, anc1_any_visit=13","penta1_0_11m=9, opv1_0_11m=21, anc1_any_visit=13",PASS
+Ward 13: text in a number cell reported,1 cell,1 cell(s) contain text instead of a number - treated as blank.,PASS
+Ward 13: extra-zero typing error removed,penta3_0_11m not 100,outliers removed: 1; value used: 12,PASS
+"Ward 2: duplicate reported, corrected row used",warning + births_reported = 9,births_reported = 9; 1 ward-month(s) appear twice - the last row is used.,PASS
+ANC alert agrees with a hand calculation,13/13 wards agree,"13/13 agree; fired in ward(s) 3, 5, 9",PASS
+low-birth-weight alert agrees with a hand calculation,13/13 wards agree,13/13 agree; fired in ward(s) 8,PASS
+missing-report alert agrees with a hand calculation,13/13 wards agree,13/13 agree; fired in ward(s) 4,PASS
+Saved month reopens with the same results,identical,identical,PASS
+Broken file refused with plain messages,"ward 15, month 13 and year format reported",Ward number not recognised: 15 (must be 1-13). / month_no_fy must be 1-12 (1 = Shrawan ... 12 = Asar). / fiscal_year must look like 2083/84.,PASS

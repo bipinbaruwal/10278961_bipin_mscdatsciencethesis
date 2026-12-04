@@ -1,0 +1,14 @@
+﻿ward_no,health_facility,settlement_type,population_2082_83,population_density_per_sqkm,piped_water_access_pct,improved_sanitation_pct,income_band_low_pct,income_band_middle_pct,income_band_high_pct,economic_vulnerability_score,health_facility_np
+1,Basic Health Service Centre - Ward 1,Peri-urban/forest edge,8558,1860,62,95,38,43.4,18.6,0.495,आधारभूत स्वास्थ्य सेवा केन्द्र – वडा १
+2,Chapali Bhadrakali Health Post,Peri-urban,12072,3551,70,96,33,46.9,20.1,-0.152,चपली भद्रकाली स्वास्थ्य चौकी
+3,Budhanilkantha Health Post (Birthing Centre),Urban core,15800,6077,82,98,22,46.8,31.2,-1.47,बुढानीलकण्ठ स्वास्थ्य चौकी (प्रसूति केन्द्र)
+4,No ward facility (served by neighbouring HFs),Peri-urban,13900,4793,66,95,36,44.8,19.2,0.431,वडामा स्वास्थ्य संस्था छैन (छिमेकी संस्थाबाट सेवा)
+5,Basic Health Service Centre - Ward 5,Peri-urban,12600,5040,72,96,30,49.0,21.0,-0.464,आधारभूत स्वास्थ्य सेवा केन्द्र – वडा ५
+6,Khadka Bhadrakali Health Post,Semi-rural,11700,3250,60,93,37,47.2,15.8,0.546,खड्का भद्रकाली स्वास्थ्य चौकी
+7,Basic Health Service Centre - Ward 7,Semi-rural,9800,2333,55,91,44,42.0,14.0,1.531,आधारभूत स्वास्थ्य सेवा केन्द्र – वडा ७
+8,Mahankal Health Post (Wards 8-9),Urban dense,10871,7765,78,98,27,43.8,29.2,-0.778,महांकाल स्वास्थ्य चौकी (वडा ८–९)
+9,Mahankal Health Post (Wards 8-9),Urban dense,21083,11096,76,98,29,42.6,28.4,-0.455,महांकाल स्वास्थ्य चौकी (वडा ८–९)
+10,Budhanilkantha Municipal Hospital,Urban dense,21500,11944,80,98,25,45.0,30.0,-0.979,बुढानीलकण्ठ नगर अस्पताल
+11,Kapan Health Post,Urban dense,22400,13176,81,98,24,45.6,30.4,-1.033,कपन स्वास्थ्य चौकी
+12,Basic Health Service Centre - Ward 12,Urban dense/informal,17329,10831,58,92,47,31.8,21.2,2.159,आधारभूत स्वास्थ्य सेवा केन्द्र – वडा १२
+13,Chunikhel Health Post (Birthing Centre),Semi-rural,10925,3213,64,94,35,48.8,16.2,0.169,चुनिखेल स्वास्थ्य चौकी (प्रसूति केन्द्र)

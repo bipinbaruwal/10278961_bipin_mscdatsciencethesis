@@ -1,0 +1,8 @@
+feature,true_quantity,r_overall,r_within_ward,n
+Maternal Attendance Decline Index,true_anc_decline,0.357,0.378,1923
+LBW proportion (3 months),true_lbw_3m,0.285,0.246,2001
+Vaccine Default Rate (3 months),true_default_3m,0.079,0.078,1988
+Vaccine Default Rate (6 months),true_default_6m,0.125,0.114,1949
+Penta1-Penta3 dropout (6 months),true_default_6m,0.118,0.185,1936
+Recent adverse-event rate,latent_risk_index,0.635,0.645,2000
+Penta3 coverage gap vs HMIS capture rate,capture_penta1_kappa,0.854,-0.072,1884

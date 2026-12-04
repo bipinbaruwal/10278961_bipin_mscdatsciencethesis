@@ -1,0 +1,15 @@
+﻿ward_no,health_facility,fiscal_year,month_no_fy,month_bs,period_bs,approx_gregorian,target_expected_pregnancies,target_expected_live_births,target_under1,bcg_0_11m,penta1_0_11m,penta2_0_11m,penta3_0_11m,opv1_0_11m,opv2_0_11m,opv3_0_11m,measles_mr1_0_11m,anc1_any_visit,anc4_protocol,anc8_protocol,institutional_deliveries_hf,births_reported,births_weighed,lbw_births_under_2500g,neonatal_deaths,postneonatal_deaths,infant_ari_cases,infant_pneumonia_psbi_cases,infant_diarrhoea_cases,infant_new_underweight_cases,reporting_status
+1,Basic Health Service Centre - Ward 1,2083/84,3,Asoj,2083-06,2026-09,126,107,107,1,4,1,0,2,6,0,4,2,1,0,,7,5,0,0,0,1,0,0,0,on_time
+2,Chapali Bhadrakali Health Post,2083/84,3,Asoj,2083-06,2026-09,178,151,150,0,2,10,4,0,1,3,6,3,2,0,,0,8,0,0,0,1,0,0,0,on_time
+2,Chapali Bhadrakali Health Post,2083/84,3,Asoj,2083-06,2026-09,178,151,150,0,2,10,4,0,1,3,6,3,2,0,,9,8,0,0,0,1,0,0,0,on_time
+3,Budhanilkantha Health Post (Birthing Centre),2083/84,3,Asoj,2083-06,2026-09,233,198,197,17,21,13,35,16,12,14,45,12,0,4,6,3,5,0,0,0,3,0,1,0,on_time
+4,No ward facility (served by neighbouring HFs),2083/84,3,Asoj,2083-06,2026-09,205,174,173,,,,,,,,,,,,,,,,,,,,,,not_reported
+5,Basic Health Service Centre - Ward 5,2083/84,3,Asoj,2083-06,2026-09,186,157,157,3,3,1,14,15,7,10,23,6,1,20,,3,5,1,0,0,0,0,0,0,on_time
+6,Khadka Bhadrakali Health Post,2083/84,3,Asoj,2083-06,2026-09,173,146,146,10,14,6,2,6,2,2,6,19,2,3,,12,5,2,0,0,2,0,0,0,on_time
+7,Basic Health Service Centre - Ward 7,2083/84,3,Asoj,2083-06,2026-09,145,123,122,0,2,4,14,3,1,3,10,1,3,1,,3,5,1,0,0,2,0,10,0,on_time
+8,Mahankal Health Post (Wards 8-9),2083/84,3,Asoj,2083-06,2026-09,160,135,136,0,3,4,7,0,5,11,6,2,1,0,,10,10,7,0,0,0,0,0,0,on_time
+9,Mahankal Health Post (Wards 8-9),2083/84,3,Asoj,2083-06,2026-09,284,241,240,1,9,13,1,3,9,4,8,0,0,1,,9,16,0,0,0,5,10,12,5,on_time
+10,Budhanilkantha Municipal Hospital,2083/84,3,Asoj,2083-06,2026-09,317,269,268,13,29,29,29,16,49,35,19,18,0,11,3,6,3,1,2,0,1,0,0,0,on_time
+11,Kapan Health Post,2083/84,3,Asoj,2083-06,2026-09,330,280,279,6,40,11,15,10,15,4,39,8,2,6,,6,7,0,0,0,6,3,1,0,on_time
+12,Basic Health Service Centre - Ward 12,2083/84,3,Asoj,2083-06,2026-09,256,217,216,3,13,2,8,3,3,11,5,6,2,9,,11,13,2,0,2,0,5,11,0,on_time
+13,Chunikhel Health Post (Birthing Centre),2083/84,3,Asoj,2083-06,2026-09,161,137,137,0,९,13,100,२१,1,10,32,१३,1,5,3,7,5,0,0,0,nil,0,0,0,on_time

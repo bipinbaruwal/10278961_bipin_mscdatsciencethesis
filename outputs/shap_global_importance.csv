@@ -1,0 +1,23 @@
+feature,mean_abs_shap,category,share
+month_sin,0.343,Context (season & recent history),0.1804
+lag_adverse_rate_3m,0.2609,Context (season & recent history),0.1372
+economic_vulnerability_score,0.2192,Economic vulnerability,0.1153
+antigen_coverage_gap_mr1,0.2034,Vaccination,0.1069
+dropout_penta1_penta3_6m,0.1548,Vaccination,0.0814
+mr1_completion_rate,0.1226,Vaccination,0.0645
+vaccine_default_rate,0.0872,Vaccination,0.0459
+lbw_proportion_12m,0.0846,Birth weight,0.0445
+piped_water_access_pct,0.0816,Economic vulnerability,0.0429
+antigen_coverage_gap_penta3,0.0726,Vaccination,0.0382
+maternal_attendance_decline_index,0.0461,Maternal care,0.0243
+vaccine_default_rate_6m,0.0387,Vaccination,0.0203
+report_missing_12m,0.0304,Context (season & recent history),0.016
+lbw_proportion_monthly,0.0299,Birth weight,0.0157
+anc4_to_anc1_ratio_6m,0.0299,Maternal care,0.0157
+lbw_proportion_3m,0.0249,Birth weight,0.0131
+income_band_low_pct,0.0167,Economic vulnerability,0.0088
+is_monsoon,0.0153,Context (season & recent history),0.0081
+improved_sanitation_pct,0.0148,Economic vulnerability,0.0078
+month_cos,0.0127,Context (season & recent history),0.0067
+population_density_per_sqkm,0.0121,Economic vulnerability,0.0064
+is_winter,0.0,Context (season & recent history),0.0

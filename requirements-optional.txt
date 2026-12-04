@@ -1,0 +1,3 @@
+# Optional: only used to draw the SHAP beeswarm figure (outputs/figures/shap_summary_beeswarm.png).
+# The pipeline and dashboard work without it (SHAP values come from XGBoost itself).
+shap>=0.46

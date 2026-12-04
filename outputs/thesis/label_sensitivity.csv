@@ -1,0 +1,16 @@
+label_definition,threshold_per_1000,test_prevalence,model,auc_roc,weighted_f1
+78th percentile (main),72.63,0.163,Logistic Regression,0.771,0.823
+78th percentile (main),72.63,0.163,Random Forest,0.778,0.837
+78th percentile (main),72.63,0.163,XGBoost,0.778,0.823
+70th percentile,59.03,0.242,Logistic Regression,0.715,0.741
+70th percentile,59.03,0.242,Random Forest,0.706,0.76
+70th percentile,59.03,0.242,XGBoost,0.717,0.741
+85th percentile,95.93,0.093,Logistic Regression,0.805,0.872
+85th percentile,95.93,0.093,Random Forest,0.837,0.891
+85th percentile,95.93,0.093,XGBoost,0.817,0.887
+Equal severity weights,141.93,0.149,Logistic Regression,0.77,0.814
+Equal severity weights,141.93,0.149,Random Forest,0.772,0.828
+Equal severity weights,141.93,0.149,XGBoost,0.785,0.824
+Deaths weighted x5,83.95,0.184,Logistic Regression,0.708,0.774
+Deaths weighted x5,83.95,0.184,Random Forest,0.705,0.815
+Deaths weighted x5,83.95,0.184,XGBoost,0.72,0.793

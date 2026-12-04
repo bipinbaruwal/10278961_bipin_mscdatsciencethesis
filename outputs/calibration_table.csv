@@ -1,0 +1,22 @@
+model,bin,n,mean_predicted,observed_rate
+Logistic Regression,0.0-0.1,66,0.0776,0.0455
+Logistic Regression,0.1-0.2,194,0.148,0.0825
+Logistic Regression,0.2-0.3,91,0.2404,0.1758
+Logistic Regression,0.3-0.4,35,0.344,0.1714
+Logistic Regression,0.4-0.5,23,0.4488,0.5652
+Logistic Regression,0.5-0.6,6,0.5461,0.6667
+Logistic Regression,0.6-0.7,5,0.6472,0.8
+Random Forest,0.0-0.1,77,0.0736,0.039
+Random Forest,0.1-0.2,185,0.1471,0.0919
+Random Forest,0.2-0.3,83,0.2439,0.1325
+Random Forest,0.3-0.4,31,0.3479,0.2258
+Random Forest,0.4-0.5,30,0.436,0.4333
+Random Forest,0.5-0.6,17,0.5407,0.8235
+Random Forest,0.6-0.7,6,0.627,0.8333
+XGBoost,0.0-0.1,114,0.0738,0.0439
+XGBoost,0.1-0.2,158,0.1437,0.1203
+XGBoost,0.2-0.3,68,0.2429,0.0882
+XGBoost,0.3-0.4,33,0.3515,0.2121
+XGBoost,0.4-0.5,20,0.4405,0.3
+XGBoost,0.5-0.6,17,0.543,0.7647
+XGBoost,0.6-0.7,16,0.6547,0.75

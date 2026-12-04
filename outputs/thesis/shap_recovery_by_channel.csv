@@ -1,0 +1,10 @@
+true_channel,share
+True: vaccine default,0.212
+True: seasonality,0.195
+Recording pattern (no true effect),0.161
+Persistence of risk (recent outcomes),0.137
+True: economic vulnerability,0.115
+True: low birth weight,0.073
+Census proxy of vulnerability,0.066
+True: ANC decline,0.024
+Data quality,0.016

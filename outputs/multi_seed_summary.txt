@@ -1,0 +1,20 @@
+ROBUSTNESS ACROSS 5 SYNTHETIC DATASETS (seeds 2083, 7, 11, 23, 42)
+
+                    auc_roc                      weighted_f1                       brier                     
+                       mean    std    min    max        mean    std    min    max   mean    std    min    max
+model                                                                                                        
+Logistic Regression   0.671  0.076  0.589  0.771       0.788  0.028  0.752  0.817  0.127  0.016  0.110  0.148
+Random Forest         0.712  0.062  0.656  0.778       0.792  0.020  0.776  0.821  0.122  0.014  0.108  0.138
+Random baseline       0.503  0.034  0.456  0.532       0.714  0.039  0.647  0.744  0.308  0.030  0.287  0.361
+XGBoost               0.702  0.065  0.638  0.778       0.790  0.015  0.768  0.802  0.123  0.014  0.110  0.140
+
+XGBoost AUC > Logistic Regression AUC in 5 of 5 datasets
+XGBoost AUC > Random Forest AUC in 0 of 5 datasets
+Best model by AUC per dataset: {'Random Forest': 5}
+
+RQ1 category SHAP shares (XGBoost), mean over datasets:
+rq1_share_vaccination               0.306
+rq1_share_context                   0.326
+rq1_share_economic_vulnerability    0.184
+rq1_share_birth_weight              0.078
+rq1_share_maternal_care             0.106

@@ -1,0 +1,25 @@
+column,population,role
+target_expected_pregnancies,Pregnancies producing the infant cohort,Denominator for ANC only
+target_expected_live_births,Infant cohort (live births),Denominator
+target_under1,Infants 0-11 months,Denominator
+bcg_0_11m,Infants 0-11 months,Dose at birth
+penta1_0_11m,Infants 0-11 months,Dose at 6 weeks
+penta2_0_11m,Infants 0-11 months,Dose at 10 weeks
+penta3_0_11m,Infants 0-11 months,Dose at 14 weeks
+opv1_0_11m,Infants 0-11 months,Dose at 6 weeks
+opv2_0_11m,Infants 0-11 months,Dose at 10 weeks
+opv3_0_11m,Infants 0-11 months,Dose at 14 weeks
+measles_mr1_0_11m,Infants 0-11 months,Dose at 9 months
+anc1_any_visit,Pregnancies producing the infant cohort,Prenatal care of the infants (proposal predictor)
+anc4_protocol,Pregnancies producing the infant cohort,Prenatal care of the infants (proposal predictor)
+anc8_protocol,Pregnancies producing the infant cohort,Prenatal care of the infants (proposal predictor)
+institutional_deliveries_hf,Infant cohort (births),Place of birth
+births_reported,Infant cohort (births),Births
+births_weighed,Infant cohort (births),Births with weight
+lbw_births_under_2500g,Infant cohort (births),"Birth weight < 2,500 g"
+neonatal_deaths,Infants 0-27 days,Outcome
+postneonatal_deaths,Infants 28 days-11 months,Outcome
+infant_ari_cases,Infants 0-11 months,Outcome
+infant_pneumonia_psbi_cases,Infants 0-11 months,Outcome
+infant_diarrhoea_cases,Infants 0-11 months,Outcome
+infant_new_underweight_cases,Infants 0-11 months,Outcome

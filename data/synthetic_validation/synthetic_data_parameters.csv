@@ -1,0 +1,162 @@
+﻿group,parameter,value,basis,explanation
+Generator parameter,births_seasonal_amp,0.06,ASSUMPTION,Births vary +/-6% across the year
+Generator parameter,anc1_true,0.95,"LIT [12],[13]",True share of pregnant women with >=1 ANC visit (high in urban Kathmandu Valley)
+Generator parameter,anc4_true,0.82,"LIT [12],[13]",True share completing 4 ANC visits
+Generator parameter,anc8_start,0.12,DECK,8-contact ANC uptake in FY 2078/79; ramps up (municipal ANC8: 364 -> 459 -> 798)
+Generator parameter,anc8_ramp,0.06,DECK,Annual increase in 8-contact ANC uptake
+Generator parameter,anc_episode_prob,0.04,ASSUMPTION,Monthly chance a ward starts an ANC attendance decline episode
+Generator parameter,anc_episode_months,"[3, 8]",ASSUMPTION,Episode length 3-7 months (numpy upper bound exclusive)
+Generator parameter,anc_episode_depth,"[0.15, 0.38]",ASSUMPTION,Attendance drop 15-38% (proposal example: 23% decline)
+Generator parameter,anc_ar_rho,0.6,ASSUMPTION,Month-to-month persistence of ANC noise
+Generator parameter,anc_ar_sd,0.035,ASSUMPTION,Size of ANC monthly noise
+Generator parameter,vulnerability_boost,0.5,"LIT [2],[13],[21]",Disruptions are more frequent in economically vulnerable wards (equity gradient)
+Generator parameter,penta1_uptake,0.96,"LIT [15],[25] + DECK",True Penta-1 uptake among resident infants
+Generator parameter,penta1_evs_slope,0.015,LIT [21],Lower uptake per SD of economic vulnerability
+Generator parameter,bcg_uptake,0.97,LIT [25],True BCG uptake (Kathmandu slum study: BCG 95%)
+Generator parameter,default_base,0.045,"LIT [15],[60] adapted",Baseline Penta-1 -> Penta-3 default propensity
+Generator parameter,default_evs_slope,0.01,"LIT [21],[24]",Extra default per SD of economic vulnerability
+Generator parameter,default_ar_rho,0.75,ASSUMPTION,Persistence of default fluctuations
+Generator parameter,default_ar_sd,0.015,ASSUMPTION,Size of default fluctuations
+Generator parameter,default_surge_prob,0.025,ASSUMPTION,"Monthly chance of a default surge (FCHV vacancy, outreach disruption)"
+Generator parameter,surge_if_anc_episode,0.15,ASSUMPTION,Surges are likelier during ANC decline episodes (shared disruption)
+Generator parameter,default_surge_months,"[2, 6]",ASSUMPTION,Surge length 2-5 months
+Generator parameter,default_surge_size,"[0.1, 0.25]",LIT [60],Surge adds 10-25 points of default (defaulting 5-23% along the schedule)
+Generator parameter,default_share_10wk,0.5,LIT [60],Share of full default reached by the 10-week dose
+Generator parameter,default_share_9m,1.4,LIT [60],Default multiplier at 9 months (MR1) - defaulting accumulates along the infant schedule
+Generator parameter,delay_base,0.12,LIT [16],Share of doses given 1-2 months late (timely vs crude coverage gap)
+Generator parameter,delay_evs,0.05,"LIT [16],[25]",Extra delay per SD of vulnerability
+Generator parameter,delay_covid,0.5,ASSUMPTION,Extra delay at full COVID-19 disruption
+Generator parameter,delay_share_1m,0.7,ASSUMPTION,"Of delayed doses, share 1 month late"
+Generator parameter,delay_share_2m,0.3,ASSUMPTION,"Of delayed doses, share 2 months late"
+Generator parameter,stockout_prob,0.012,ASSUMPTION,Monthly chance of a vaccine stock-out
+Generator parameter,stockout_days,"[5, 26]",ASSUMPTION,Stock-out length 5-25 days
+Generator parameter,stockout_default_bump,0.06,ASSUMPTION,Extra default during a stock-out
+Generator parameter,covid_default_bump,0.1,ASSUMPTION,Extra default at full COVID-19 disruption
+Generator parameter,lbw_base,0.108,"LIT [70],[116] + ASSUMPTION",Baseline LBW proportion (~11%; LMIC range 10-15%)
+Generator parameter,lbw_evs_slope,0.01,"LIT [8],[73]",Extra LBW per SD of economic vulnerability
+Generator parameter,lbw_ar_rho,0.8,ASSUMPTION,Persistence of LBW fluctuations
+Generator parameter,lbw_ar_sd,0.012,ASSUMPTION,Size of LBW fluctuations
+Generator parameter,lbw_secular_decline,0.0015,ASSUMPTION,LBW falls 0.15 points per year
+Generator parameter,covid_lbw_bump,0.01,ASSUMPTION,Extra LBW at full COVID-19 disruption
+Generator parameter,rate_ari,0.06,ASSUMPTION,Infant ARI (no pneumonia) episodes
+Generator parameter,rate_pneumonia_psbi,0.006,ASSUMPTION + LIT [7],"Pneumonia / possible serious bacterial infection (sepsis leading cause, ref [7])"
+Generator parameter,rate_diarrhoea,0.025,ASSUMPTION,Infant diarrhoea episodes
+Generator parameter,rate_underweight,0.025,DECK (pattern),New underweight among GM registrations (decks: 0-5%)
+Generator parameter,gm_registration_share,0.9,ASSUMPTION,Share of births reaching growth monitoring
+Generator parameter,nmr,0.013,LIT [2] adapted,"Neonatal mortality 13/1,000 (national 21/1,000; urban setting lower)"
+Generator parameter,pnmr,0.006,LIT [1] adapted,"Post-neonatal infant mortality 6/1,000"
+Generator parameter,elast_ari,0.5,ASSUMPTION,How strongly ARI follows the latent risk
+Generator parameter,elast_diarrhoea,0.8,ASSUMPTION,How strongly diarrhoea follows the latent risk
+Generator parameter,elast_underweight,0.9,ASSUMPTION,How strongly underweight follows the latent risk
+Generator parameter,capture_backcast_growth,0.025,ASSUMPTION,Public-sector capture 2.5%/yr higher in earlier years (private sector grew)
+Generator parameter,capture_noise_vdc_era,0.1,LIT [32],Year-to-year capture noise before federalisation (FY <= 2073/74)
+Generator parameter,capture_noise_later,0.06,ASSUMPTION,Year-to-year capture noise after federalisation
+Generator parameter,capture_backcast_growth_anc,0.02,ASSUMPTION,"Same, for ANC / GM indicators"
+Generator parameter,capture_noise_anc,0.08,ASSUMPTION,Year-to-year noise for ANC / GM capture
+Generator parameter,anc4_capture_rel,0.55,DECK,ANC4 recorded relative to ANC1 in wards without a deck (deck ratios 0.22-0.75)
+Generator parameter,covid_service_drop,0.5,ASSUMPTION,Services/care-seeking halved at full COVID-19 disruption
+Generator parameter,covid_gm_drop,0.6,ASSUMPTION,Growth monitoring drop at full COVID-19 disruption
+Generator parameter,covid_birth_reporting_drop,0.3,ASSUMPTION,Birth notification drop at full COVID-19 disruption
+Generator parameter,weighed_share_start,0.82,ASSUMPTION,Share of reported births with a recorded weight in FY 2070/71
+Generator parameter,weighed_share_trend,0.012,ASSUMPTION,Annual increase in weighed share (capped at 97%)
+Generator parameter,lbw_reporting_noise,0.08,ASSUMPTION,Reporting noise on LBW
+Generator parameter,fairness_trap_evs_penalty,0.3,"DESIGN for RQ2 + LIT [97],[99]",Morbidity in vulnerable wards is under-recorded (care-seeking gap)
+Generator parameter,care_seeking_ari,0.45,ASSUMPTION,Share of infant ARI episodes reaching a public facility
+Generator parameter,care_seeking_pneumonia,0.75,ASSUMPTION,Share of pneumonia/PSBI episodes reaching a public facility
+Generator parameter,care_seeking_diarrhoea,0.5,ASSUMPTION,Share of diarrhoea episodes reaching a public facility
+Generator parameter,death_capture,0.55,ASSUMPTION + LIT [6],"Share of infant deaths recorded (over half of neonatal deaths occur at home, ref [6])"
+Generator parameter,death_capture_evs,0.2,ASSUMPTION,Lower death recording in vulnerable wards
+Generator parameter,missing_vdc_era,0.1,LIT [32] + ASSUMPTION,"Missing monthly reports, FY 2070/71-2073/74 (VDC era)"
+Generator parameter,missing_2074_77,0.05,ASSUMPTION,"Missing reports, FY 2074/75-2076/77"
+Generator parameter,missing_2077_80,0.025,LIT [33],"Missing reports, FY 2077/78-2079/80"
+Generator parameter,missing_recent,0.004,LIT [33] + DECK,Missing reports from FY 2080/81 (DHIS2 98-100%; decks show 100%)
+Generator parameter,missing_evs_boost,0.5,ASSUMPTION,More missing reports in vulnerable wards
+Generator parameter,missing_no_facility_mult,1.3,ASSUMPTION,Ward 4 (no own facility) misses more reports
+Generator parameter,missing_covid,0.1,ASSUMPTION,Extra missing reports at full COVID-19 disruption
+Generator parameter,late_report_share,0.05,LIT [33],Late reports (DHIS2 timeliness 94-96%)
+Generator parameter,facility_name_case_noise,0.02,ASSUMPTION,Rows with facility name in upper case
+Generator parameter,blank_cell_early,0.025,ASSUMPTION,"Blank cells, FY <= 2076/77"
+Generator parameter,blank_cell_recent,0.006,ASSUMPTION,"Blank cells, later years"
+Generator parameter,outlier_rate,0.0035,"LIT [32],[27],[28]","Cells with a typing error (district over-reporting 31-155%, ref [32])"
+Generator parameter,outlier_x10_share,0.7,ASSUMPTION,Typing errors that add an extra digit (x10); rest +100
+Generator parameter,nepali_digit_early,0.005,DECK (pattern),"Cells typed in Nepali digits, FY <= 2076/77 (decks use Preeti/Devanagari digits)"
+Generator parameter,nepali_digit_recent,0.002,DECK (pattern),"Cells typed in Nepali digits, later years"
+Generator parameter,duplicate_rate,0.005,ASSUMPTION,Re-submitted duplicate monthly reports
+True effect on latent risk,evs,0.25,DESIGN,Coefficient in the latent infant-risk index (used to check SHAP recovery)
+True effect on latent risk,default,0.55,DESIGN,Coefficient in the latent infant-risk index (used to check SHAP recovery)
+True effect on latent risk,anc_decline,0.6,DESIGN,Coefficient in the latent infant-risk index (used to check SHAP recovery)
+True effect on latent risk,lbw,0.5,DESIGN,Coefficient in the latent infant-risk index (used to check SHAP recovery)
+True effect on latent risk,evs_x_ancdecline,0.3,DESIGN,Coefficient in the latent infant-risk index (used to check SHAP recovery)
+True effect on latent risk,covid,0.3,DESIGN,Coefficient in the latent infant-risk index (used to check SHAP recovery)
+True effect on latent risk,fchv,-0.12,DESIGN,Coefficient in the latent infant-risk index (used to check SHAP recovery)
+True effect on latent risk,mss,-0.1,DESIGN,Coefficient in the latent infant-risk index (used to check SHAP recovery)
+True effect on latent risk,ward_sd,0.15,DESIGN,Coefficient in the latent infant-risk index (used to check SHAP recovery)
+True effect on latent risk,ar_rho,0.7,DESIGN,Coefficient in the latent infant-risk index (used to check SHAP recovery)
+True effect on latent risk,ar_sd,0.3,DESIGN,Coefficient in the latent infant-risk index (used to check SHAP recovery)
+Outcome severity weight,ari,0.2,ASSUMPTION,Weight in the infant adverse-event index (target)
+Outcome severity weight,pneu,1.0,ASSUMPTION,Weight in the infant adverse-event index (target)
+Outcome severity weight,diar,0.4,ASSUMPTION,Weight in the infant adverse-event index (target)
+Outcome severity weight,uw,1.0,ASSUMPTION,Weight in the infant adverse-event index (target)
+Outcome severity weight,death,3.0,ASSUMPTION,Weight in the infant adverse-event index (target)
+Municipal target (FY 2082/83),pop,188538,DECK,Municipal deck slide 7
+Municipal target (FY 2082/83),u1,2271,DECK,Municipal deck slide 7
+Municipal target (FY 2082/83),elb,2280,DECK,Municipal deck slide 7
+Municipal target (FY 2082/83),preg,2686,DECK,Municipal deck slide 7
+COVID-19 intensity,month_index_80,0.8,ASSUMPTION (public timeline),Lockdown Chaitra 2076; second wave Baisakh 2078
+COVID-19 intensity,month_index_81,1.0,ASSUMPTION (public timeline),Lockdown Chaitra 2076; second wave Baisakh 2078
+COVID-19 intensity,month_index_82,0.9,ASSUMPTION (public timeline),Lockdown Chaitra 2076; second wave Baisakh 2078
+COVID-19 intensity,month_index_83,0.6,ASSUMPTION (public timeline),Lockdown Chaitra 2076; second wave Baisakh 2078
+COVID-19 intensity,month_index_84,0.4,ASSUMPTION (public timeline),Lockdown Chaitra 2076; second wave Baisakh 2078
+COVID-19 intensity,month_index_85,0.3,ASSUMPTION (public timeline),Lockdown Chaitra 2076; second wave Baisakh 2078
+COVID-19 intensity,month_index_86,0.2,ASSUMPTION (public timeline),Lockdown Chaitra 2076; second wave Baisakh 2078
+COVID-19 intensity,month_index_87,0.15,ASSUMPTION (public timeline),Lockdown Chaitra 2076; second wave Baisakh 2078
+COVID-19 intensity,month_index_93,0.7,ASSUMPTION (public timeline),Lockdown Chaitra 2076; second wave Baisakh 2078
+COVID-19 intensity,month_index_94,0.8,ASSUMPTION (public timeline),Lockdown Chaitra 2076; second wave Baisakh 2078
+COVID-19 intensity,month_index_95,0.4,ASSUMPTION (public timeline),Lockdown Chaitra 2076; second wave Baisakh 2078
+COVID-19 intensity,month_index_96,0.15,ASSUMPTION (public timeline),Lockdown Chaitra 2076; second wave Baisakh 2078
+Vaccine introduction (approx.),anc8,96,ASSUMPTION - verify,Month index (0 = Shrawan 2070) before which the field is structurally blank
+Vaccine introduction (approx.),mss,72,ASSUMPTION - verify,Month index (0 = Shrawan 2070) before which the field is structurally blank
+Calibration anchor (ward deck),ward_1_penta1,"[34, 16, 25]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_1_penta3,"[47, 17, 38]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_1_mr1,"[36, 24, 41]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_1_bcg,"[10, 4, 4]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_1_anc1,"[10.7, 7.1, 17.8]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_1_anc4,"[32.0, 23.1, 17.8]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_1_anc8,"[1.8, 8.9, 12.5]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_1_gm_new,"[60, 20, 32]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_2_penta1,"[67.7, 56.4, 53]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_2_penta3,"[81.8, 57.8, 74]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_2_mr1,"[98.7, 69.1, 79]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_2_bcg,"[18.3, 19.7, 17]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_2_anc1,"[18.4, 35.1, 43.4]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_2_anc4,"[10.0, 16.7, 30.1]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_2_anc8,"[5.0, 13.4, 21.7]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_2_gm_new,"[95.9, 84.6, 60.6]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_89_penta1,"[118, 104, 90]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_89_penta3,"[168, 142, 106]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_89_mr1,"[181, 177, 145]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_89_bcg,"[14, 8, 9]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_89_anc1,"[62.6, 57.5, 76.7]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_89_anc4,"[13.7, 13.5, 57.5]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_89_anc8,"[12.3, 8.2, 19.2]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_89_gm_new,"[184, 146, 216]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_13_penta1,"[120.5, 86.5, 155]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_13_penta3,"[124.5, 104.8, 147]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_13_mr1,"[155.9, 107.4, 163]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_13_bcg,"[61.6, 40.6, 55]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_13_anc1,"[97.7, 117.8, 133.3]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_13_anc4,"[29.5, 31.0, 77.5]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_13_anc8,"[34.1, 40.3, 83.7]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (ward deck),ward_13_gm_new,"[241, 146.7, 178.2]",DECK,"Counts for FY 2080/81, 2081/82, 2082/83"
+Calibration anchor (municipal deck),municipal_penta1_pct,"[60, 46, null]",DECK,"FY 2080/81, 2081/82, 2082/83 (None = given as % instead)"
+Calibration anchor (municipal deck),municipal_penta1,"[null, null, 1442]",DECK,"FY 2080/81, 2081/82, 2082/83 (None = given as % instead)"
+Calibration anchor (municipal deck),municipal_penta3_pct,"[74, 53, null]",DECK,"FY 2080/81, 2081/82, 2082/83 (None = given as % instead)"
+Calibration anchor (municipal deck),municipal_penta3,"[null, null, 1679]",DECK,"FY 2080/81, 2081/82, 2082/83 (None = given as % instead)"
+Calibration anchor (municipal deck),municipal_mr1_pct,"[82, 56, null]",DECK,"FY 2080/81, 2081/82, 2082/83 (None = given as % instead)"
+Calibration anchor (municipal deck),municipal_mr1,"[null, null, 1840]",DECK,"FY 2080/81, 2081/82, 2082/83 (None = given as % instead)"
+Calibration anchor (municipal deck),municipal_bcg_pct,"[35, 25, null]",DECK,"FY 2080/81, 2081/82, 2082/83 (None = given as % instead)"
+Calibration anchor (municipal deck),municipal_bcg,"[null, null, 770]",DECK,"FY 2080/81, 2081/82, 2082/83 (None = given as % instead)"
+Calibration anchor (municipal deck),municipal_anc1,"[1337, 1283, 1300]",DECK,"FY 2080/81, 2081/82, 2082/83 (None = given as % instead)"
+Calibration anchor (municipal deck),municipal_anc8,"[364, 459, 798]",DECK,"FY 2080/81, 2081/82, 2082/83 (None = given as % instead)"
+Calibration anchor (municipal deck),municipal_gm_new,"[1800, 1856, 1570]",DECK,"FY 2080/81, 2081/82, 2082/83 (None = given as % instead)"
+Calibration anchor (municipal deck),municipal_inst_deliv,"[165, 142, 171]",DECK,"FY 2080/81, 2081/82, 2082/83 (None = given as % instead)"

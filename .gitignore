@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Recreated by `python run_all.py` (depends on the installed library versions)
+outputs/model_bundle.joblib
+
+# Made while using the dashboard or the notebook
+outputs/decision_log.csv
+data/uploaded_months/
+bnk_results.zip
+
+# ---------------------------------------------------------------------------
+# REAL HMIS DATA MUST NEVER BE COMMITTED. Keep real exports outside this folder.
+# The patterns below are only a safety net.
+# ---------------------------------------------------------------------------
+data/real/
+data/private/
+*REAL*.csv
+*real*.csv
+*.xlsx
+*.xls

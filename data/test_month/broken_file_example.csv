@@ -1,0 +1,4 @@
+﻿ward_no,health_facility,fiscal_year,month_no_fy,month_bs,period_bs,approx_gregorian,target_expected_pregnancies,target_expected_live_births,target_under1,bcg_0_11m,penta1_0_11m,penta2_0_11m,penta3_0_11m,opv1_0_11m,opv2_0_11m,opv3_0_11m,measles_mr1_0_11m,anc1_any_visit,anc4_protocol,anc8_protocol,institutional_deliveries_hf,births_reported,births_weighed,lbw_births_under_2500g,neonatal_deaths,postneonatal_deaths,infant_ari_cases,infant_pneumonia_psbi_cases,infant_diarrhoea_cases,infant_new_underweight_cases,reporting_status
+15,Basic Health Service Centre - Ward 1,2083/84,3,Asoj,2083-06,2026-09,126,107,107,1,4,1,0,2,6,0,4,2,1,0,,7,5,0,0,0,1,0,0,0,on_time
+1,Basic Health Service Centre - Ward 1,2083/84,13,Asoj,2083-06,2026-09,126,107,107,1,4,1,0,2,6,0,4,2,1,0,,7,5,0,0,0,1,0,0,0,on_time
+1,Basic Health Service Centre - Ward 1,2083-84,3,Asoj,2083-06,2026-09,126,107,107,1,4,1,0,2,6,0,4,2,1,0,,7,5,0,0,0,1,0,0,0,on_time

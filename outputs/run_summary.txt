@@ -1,0 +1,33 @@
+BUDHANILKANTHA INFANT HEALTH RISK - RUN SUMMARY
+Run: 2026-12-04 07:51 | features: full (22) | synthetic data: True
+Label: high risk if weighted adverse events next 3 months >= 72.63 per 1,000 infants
+Train FY <= 2079/80 (1503 rows); test FY 2080/81 onwards (429 rows)
+
+TEST METRICS (95% CI from month-block bootstrap)
+  Random baseline      AUC 0.528 [0.464-0.601]  weighted-F1 0.719 [0.677-0.765]  Brier 0.298
+  Logistic Regression  AUC 0.771 [0.705-0.832]  weighted-F1 0.817 [0.779-0.852]  Brier 0.110
+  Random Forest        AUC 0.778 [0.714-0.834]  weighted-F1 0.821 [0.788-0.855]  Brier 0.111
+  XGBoost              AUC 0.778 [0.723-0.829]  weighted-F1 0.796 [0.762-0.833]  Brier 0.110
+
+H1 (XGBoost vs baselines):
+  XGBoost - Logistic Regression    AUC-ROC      diff +0.006 [-0.025, +0.037] -> No significant difference
+  XGBoost - Logistic Regression    weighted F1  diff -0.021 [-0.046, +0.001] -> No significant difference
+  XGBoost - Random baseline        AUC-ROC      diff +0.251 [+0.178, +0.327] -> XGBoost significantly better
+  XGBoost - Random baseline        weighted F1  diff +0.077 [+0.038, +0.118] -> XGBoost significantly better
+  XGBoost - Random Forest          AUC-ROC      diff +0.001 [-0.023, +0.028] -> No significant difference
+  XGBoost - Random Forest          weighted F1  diff -0.024 [-0.055, +0.003] -> No significant difference
+
+RQ1 - SHAP share by variable category (XGBoost, test set):
+  Vaccination                           35.7%
+  Context (season & recent history)     34.8%
+  Economic vulnerability                18.1%
+  Birth weight                           7.3%
+  Maternal care                          4.0%
+
+RQ2 - XGBoost by economic-vulnerability group (test set):
+  High vulnerability   prevalence 0.44  flag rate 0.74  FNR 0.16  FPR 0.66 | FNR vs TRUE 0.12
+  Low vulnerability    prevalence 0.14  flag rate 0.16  FNR 0.79  FPR 0.15 | FNR vs TRUE 0.50
+  Mid vulnerability    prevalence 0.04  flag rate 0.08  FNR 0.86  FPR 0.07 | FNR vs TRUE 1.00
+
+Finished in 42 s. Outputs in: outputs/
+Next: streamlit run dashboard.py

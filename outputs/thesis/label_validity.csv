@@ -1,0 +1,5 @@
+group,rows,true_prevalence,HMIS_label_prevalence,agreement,HMIS_label_sensitivity,HMIS_label_precision
+All wards,1971,0.204,0.208,0.879,0.714,0.7
+High vulnerability,450,0.558,0.409,0.793,0.681,0.929
+Low vulnerability,610,0.084,0.185,0.872,0.843,0.381
+Mid vulnerability,911,0.11,0.124,0.926,0.73,0.646

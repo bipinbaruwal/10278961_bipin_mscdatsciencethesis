@@ -1,0 +1,9 @@
+feature_set,model,auc_roc,auc_roc_ci_low,auc_roc_ci_high,weighted_f1,brier
+Full (22 features),Random baseline,0.528,0.464,0.601,0.719,0.298
+Full (22 features),Logistic Regression,0.771,0.705,0.832,0.817,0.11
+Full (22 features),Random Forest,0.778,0.714,0.834,0.821,0.111
+Full (22 features),XGBoost,0.778,0.723,0.829,0.796,0.11
+Proposal core (16 features),Random baseline,0.528,0.458,0.601,0.719,0.298
+Proposal core (16 features),Logistic Regression,0.775,0.705,0.833,0.794,0.119
+Proposal core (16 features),Random Forest,0.785,0.723,0.843,0.817,0.113
+Proposal core (16 features),XGBoost,0.773,0.716,0.831,0.773,0.116
